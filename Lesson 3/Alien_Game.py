@@ -1,4 +1,4 @@
-import pgzero
+import pgzrun
 from random import randint
 
 WIDTH = 500
@@ -29,4 +29,5 @@ def on_mouse_down(pos):
         message = "Bad Shot"
 
 place_alien()  # Place the alien at a random position when the game starts
-pgzero.go()  # Start the game loop
+
+pgzrun.go()  # Start the game loop
